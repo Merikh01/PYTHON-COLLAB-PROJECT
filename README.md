@@ -6,10 +6,10 @@ A simple command-line To-Do List application developed collaboratively in Python
 
 | Role | Full Name | Student ID (NIM) | GitHub Account |
 | :--- | :--- | :--- | :--- |
-| **Project Maintainer** | Taqwa Ramadhan Winata | 260211060045 | [@Merikh01](https://github.com/Merikh01) |
-| Member | Abiel Trystan | 260211060001 | [@Ee3bie](https://github.com/Ee3bie) |
-| Member | Briliant Manuel Wisamsur | 260211060086 | [@brilliantmanuel-cpu](https://github.com/brilliantmanuel-cpu) |
-| Member | Matthew Braenden Lee | 260211060037 | [@PreuBenBall](https://github.com/PreuBenBall) |
+| Project Maintainer | Taqwa Ramadhan Winata | 260211060045 | [@Merikh01](https://github.com/Merikh01) |
+| Member (Add Task Module - `todo_add.py`) | Abiel Trystan | 260211060001 | [@Ee3bie](https://github.com/Ee3bie) |
+| Member (View & Complete Task Module - `todo_view.py`) | Briliant Manuel Wisamsur | 260211060086 | [@brilliantmanuel-cpu](https://github.com/brilliantmanuel-cpu) |
+| Member (Delete Task Module - `todo_delete.py`) | Matthew Braenden Lee | 260211060037 | [@PreuBenBall](https://github.com/PreuBenBall) |
 
 ## Features
 
