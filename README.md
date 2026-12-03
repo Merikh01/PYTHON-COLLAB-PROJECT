@@ -1,5 +1,3 @@
-# PYTHON-COLLAB-PROJECT
-
 # Python Collaboration Project - [Group Name]
 
 
