@@ -6,19 +6,19 @@ A simple command-line To-Do List application developed collaboratively in Python
 
 
 
-\## Group Members
+## Group Members
 
 | Role | Full Name | Student ID (NIM) | GitHub Account |
 
 | :--- | :--- | :--- | :--- |
 
-| Project Maintainer | [Taqwa Ramadhan Winata] | [260211060045] | [@Merikh01](https://github.com/Merikh01) |
+| Project Maintainer | Taqwa Ramadhan Winata | 260211060045 | @Merikh01 | https://github.com/Merikh01 |
 
-| Member | Abiel Trystan | [260211060001] |                           
+| Member | Abiel Trystan | 260211060001 | @Ee3bie | https://github.com/Ee3bie |                          
 
-| Member | [Briliant Manuel Wisamsur]| [260211060086] | 
+| Member | Briliant Manuel Wisamsur | 260211060086 | @brilliantmanuel-cpu | https://github.com/brilliantmanuel-cpu |
 
-| Member | [Matthew Breanden Lee] | [260211060037] |
+| Member | Matthew Breanden Lee | 260211060037 | @PreuBenBall | https://github.com/PreuBenBall |
 
 
 
