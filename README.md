@@ -1,6 +1,6 @@
 # PYTHON-COLLAB-PROJECT
 
-\# Python Collaboration Project - \[Group Name]
+# Python Collaboration Project - [Group Name]
 
 
 
@@ -14,53 +14,53 @@ A simple command-line To-Do List application developed collaboratively in Python
 
 | :--- | :--- | :--- | :--- |
 
-| \*\*Project Maintainer\*\* | \[Taqwa Ramadhan Winata] | \[260211060045] | \[@Merikh01](https://github.com/Merikh01) |
+| Project Maintainer | [Taqwa Ramadhan Winata] | [260211060045] | [@Merikh01](https://github.com/Merikh01) |
 
-| Member | Abiel Trystan | \[260211060001] |                           
+| Member | Abiel Trystan | [260211060001] |                           
 
-| Member | \[Briliant Manuel Wisamsur]| \[260211060086] | 
+| Member | [Briliant Manuel Wisamsur]| [260211060086] | 
 
-| Member | \[Matthew Breanden Lee] | \[260211060037] |
-
-
-
-\## Features
-
-\- Add a new task with empty-input validation
-
-\- View all tasks with completion status (`\[ ]` / `\[x]`)
-
-\- Mark a task as completed
-
-\- Delete a task by number
+| Member | [Matthew Breanden Lee] | [260211060037] |
 
 
 
-\## Project Structure
+## Features
 
-\- `main.py` — Main menu loop and entry point of the application
+- Add a new task with empty-input validation
 
-\- `todo\_add.py` — Module for adding new tasks
+- View all tasks with completion status (`[ ]` / `[x]`)
 
-\- `todo\_view.py` — Module for viewing tasks and marking tasks as completed
+- Mark a task as completed
 
-\- `todo\_delete.py` — Module for deleting tasks
+- Delete a task by number
 
 
 
-\## How to Run the Program
+## Project Structure
 
-1\. Clone this repository:
+- `main.py` — Main menu loop and entry point of the application
 
-&#x20;  ```bash
+- `todo_add.py` — Module for adding new tasks
 
-&#x20;  git clone \[https://github.com/Merikh01/PYTHON-COLLAB-PROJECT.git](https://github.com/Merikh01/PYTHON-COLLAB-PROJECT.git)
+- `todo_view.py` — Module for viewing tasks and marking tasks as completed
 
-2\. Navigate into the project directory:
+- `todo_delete.py` — Module for deleting tasks
 
-&#x20;  `cd PYTHON-COLLAB-PROJECT`
 
-3\. Run the application:
 
-&#x20;  `python main.py`
+## How to Run the Program
+
+1. Clone this repository:
+
+```bash
+
+git clone [https://github.com/Merikh01/PYTHON-COLLAB-PROJECT.git](https://github.com/Merikh01/PYTHON-COLLAB-PROJECT.git)
+
+2. Navigate into the project directory:
+
+`cd PYTHON-COLLAB-PROJECT`
+
+3. Run the application:
+
+`python main.py`
 
