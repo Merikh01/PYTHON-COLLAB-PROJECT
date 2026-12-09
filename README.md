@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Python Collaboration Project - 404: Group Not Found
 
 A simple command-line To-Do List application developed collaboratively in Python using Git and GitHub. Users can add new tasks, view all tasks with their completion status, mark tasks as completed, and delete tasks from the list.
@@ -37,3 +36,24 @@ A simple command-line To-Do List application developed collaboratively in Python
 
 3. Run the application:
    python main.py
+
+## How to Run Doctests
+
+python -m doctest -v todo_add.py
+python -m doctest -v todo_view.py
+python -m doctest -v todo_complete.py
+python -m doctest -v todo_delete.py
+python -m doctest -v main.py
+
+Or run all modules together:
+python -m doctest -v todo_add.py todo_view.py todo_complete.py todo_delete.py main.py
+
+## Documentation & PR Workflow
+
+1. Create a docs/<topic> branch from an updated main branch.
+
+2. Add Google-style docstrings, type hints, and Examples: doctests while preserving CLI behavior.
+
+3. Verify with python -m doctest -v <file> and python main.py.
+
+4. Open a Pull Request to main including ## What changed, ## Why, and ## How to test, complete review comments, and merge.
